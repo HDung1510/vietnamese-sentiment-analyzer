@@ -1,0 +1,16 @@
+text,label
+"Giảng viên giảng bài dễ hiểu, nhiệt tình hỗ trợ sinh viên.",pos
+"Nội dung môn học hữu ích và có nhiều ví dụ thực tế.",pos
+"Thầy cô phản hồi thắc mắc nhanh và rõ ràng.",pos
+"Môn học giúp em hiểu thêm nhiều kiến thức mới.",pos
+"Bài giảng được chuẩn bị kỹ, tài liệu học tập đầy đủ.",pos
+"Môn học quá nặng, bài tập nhiều nhưng hướng dẫn chưa rõ ràng.",neg
+"Giảng viên giảng hơi nhanh, sinh viên khó theo kịp.",neg
+"Cách đánh giá chưa hợp lý và thiếu minh bạch.",neg
+"Lịch học thay đổi nhiều gây khó khăn cho sinh viên.",neg
+"Thời gian phản hồi thắc mắc của giảng viên còn chậm.",neg
+"Cơ sở vật chất ở mức bình thường, không có điểm nổi bật.",neu
+"Môn học tương đối ổn, nội dung vừa đủ.",neu
+"Tài liệu được cung cấp đầy đủ nhưng chưa thật sự chi tiết.",neu
+"Phòng học đủ dùng, không có vấn đề lớn.",neu
+"Nội dung môn học giống mô tả ban đầu.",neu

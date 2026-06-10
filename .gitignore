@@ -1,0 +1,13 @@
+__pycache__/
+.streamlit/
+.venv/
+venv/
+.env
+.DS_Store
+*.pyc
+.cache/
+data/uit_vsfc_test.csv
+streamlit.out.log
+streamlit.err.log
+Dockerfile
+.dockerignore
